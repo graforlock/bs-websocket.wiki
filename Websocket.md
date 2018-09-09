@@ -1,3 +1,13 @@
 [Websocket | MDN](https://developer.mozilla.org/en-US/docs/Web/API/MessageEvent)
 
+**`external make: string => t('msg)`**
+
+**`let onOpen = t('msg) => (MessageEvent.t => unit) => unit`**
+
+**`let onError = t('msg) => (MessageEvent.t => unit) => unit`**
+
+**`let onClose = t('msg) => (CloseEvent.t => unit) => unit`**
+
+**`let onMessage = t('msg) => (MessageEvent.t => unit) => unit`**
+
 There's the [main type](https://github.com/graforlock/bs-websocket/blob/master/src/WebsocketClient.re#L69) that matches the Web API.

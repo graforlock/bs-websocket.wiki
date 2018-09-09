@@ -2,9 +2,9 @@
 
 **`external make: string => t('msg)`**
 
-**`let send = t('msg) => 'msg => unit`**;
+Additionally, these are public convenience methods that Websocket interface exposes:
 
-Additionally, these are the convenience methods that Websocket interface exposes:
+**`let send = t('msg) => 'msg => unit`**;
 
 **`let close = (~code=Js.Undefined.t(string), ~reason=Js.Undefined.t(string), t('msg)) => unit`**
 

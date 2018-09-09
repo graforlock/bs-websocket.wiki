@@ -10,4 +10,8 @@
 
 **`let onMessage = t('msg) => (MessageEvent.t => unit) => unit`**
 
+**`let send = t('msg) => 'msg => unit`**;
+
+**`let setBinaryType = t('msg) => binaryType => string`**
+
 There's the [main type](https://github.com/graforlock/bs-websocket/blob/master/src/WebsocketClient.re#L69) that matches the Web API.

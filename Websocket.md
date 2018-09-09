@@ -18,7 +18,7 @@ ws##onopen #= onOpen;
 
 ```
 
-However, the interface exposes these are public convenience methods:
+However, the interface exposes these publicly accessible methods:
 
 **`let send = t('msg) => 'msg => unit`**;
 

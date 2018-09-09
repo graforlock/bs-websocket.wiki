@@ -2,6 +2,10 @@
 
 **`external make: string => t('msg)`**
 
+**`let send = t('msg) => 'msg => unit`**;
+
+Additionally, these are the convenience methods that Websocket interface exposes:
+
 **`let onOpen = t('msg) => (MessageEvent.t => unit) => unit`**
 
 **`let onError = t('msg) => (MessageEvent.t => unit) => unit`**
@@ -9,8 +13,6 @@
 **`let onClose = t('msg) => (CloseEvent.t => unit) => unit`**
 
 **`let onMessage = t('msg) => (MessageEvent.t => unit) => unit`**
-
-**`let send = t('msg) => 'msg => unit`**;
 
 **`let setBinaryType = t('msg) => binaryType => string`**
 

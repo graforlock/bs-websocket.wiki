@@ -7,7 +7,7 @@
 **`external wasClean : t => bool`**
 
 
-There's also a `code` type with a mapping that denote all closure codes:
+There's also a `code` type variant with a mapping that denote all closure codes:
 ```
   type code =
     | NormalClosue

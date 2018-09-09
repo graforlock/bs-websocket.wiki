@@ -2,7 +2,20 @@
 
 **`external make: string => t('msg)`**
 
-Additionally, these are public convenience methods that Websocket interface exposes:
+Once created, you can operate on native Js objects in such way:
+
+```ocaml
+let ws = Websocket.make("ws://locahost/ws");
+
+let onOpen = _ => {
+ /* set callback to ws##onmessage /*
+};
+
+ws##onopen #= onOpen;
+
+```
+
+However, the interface exposes these are public convenience methods:
 
 **`let send = t('msg) => 'msg => unit`**;
 

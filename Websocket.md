@@ -8,7 +8,8 @@ Once created, you can operate on native Js objects in such way:
 let ws = Websocket.make("ws://locahost/ws");
 
 let onOpen = _ => {
- /* set callback to ws##onmessage /*
+ (* set callback
+  ws##onmessage #= handler; *)
 };
 
 ws##onopen #= onOpen;

@@ -9,7 +9,7 @@
 
 There's also a `code` type with a mapping that denote all closure codes:
 ```
-type code =
+  type code =
     | NormalClosue
     | GoingAway
     | ProtocolError

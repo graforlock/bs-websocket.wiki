@@ -34,4 +34,6 @@ However, the interface exposes these publicly accessible methods:
 
 **`let setBinaryType = t('msg) => binaryType => string`**
 
+Their use is demonstrated in the [example](https://github.com/graforlock/bs-websocket/tree/master/example/Web.re) section.
+
 There's the [main type](https://github.com/graforlock/bs-websocket/blob/master/src/WebsocketClient.re#L69) that matches the Web API.

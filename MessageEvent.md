@@ -1,5 +1,5 @@
-**`external data : t => data('a)`**:
-Main data content for a socket message. 
+[MessageEvent | MDN](https://developer.mozilla.org/en-US/docs/Web/API/MessageEvent)
 
-**`external type_ : t => string = "type"`**:
-Type of the message event.
+**`external data : t => data('a)`**
+
+**`external type_ : t => string`**

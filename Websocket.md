@@ -6,6 +6,8 @@
 
 Additionally, these are the convenience methods that Websocket interface exposes:
 
+**`let close = (~code=Js.Undefined.t(string), ~reason=Js.Undefined.t(string), t('msg)) => unit`**
+
 **`let onOpen = t('msg) => (MessageEvent.t => unit) => unit`**
 
 **`let onError = t('msg) => (MessageEvent.t => unit) => unit`**

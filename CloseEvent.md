@@ -7,4 +7,4 @@
 **`external wasClean : t => bool`**
 
 
-There's also a `code` [type variant](https://github.com/graforlock/bs-websocket/blob/master/src/WebsocketClient.re#L13) with a mapping that denote all closure codes.
+There's also a _code_ [type variant](https://github.com/graforlock/bs-websocket/blob/master/src/WebsocketClient.re#L13) with a mapping that denote all closure codes.

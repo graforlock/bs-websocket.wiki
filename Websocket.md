@@ -26,13 +26,13 @@ However, the interface exposes these publicly accessible methods:
 
 **`let close = (~code=Js.Undefined.t(string), ~reason=Js.Undefined.t(string), t('msg)) => unit`**
 
-**`let onOpen = t('msg) => (MessageEvent.t => unit) => unit`**
+**`let onOpen = t('msg) => MessageEvent.t => unit`**
 
-**`let onError = t('msg) => (MessageEvent.t => unit) => unit`**
+**`let onError = t('msg) => MessageEvent.t => unit`**
 
-**`let onClose = t('msg) => (CloseEvent.t => unit) => unit`**
+**`let onClose = t('msg) => CloseEvent.t => unit`**
 
-**`let onMessage = t('msg) => (MessageEvent.t => unit) => unit`**
+**`let onMessage = t('msg) => MessageEvent.t => unit`**
 
 **`let setBinaryType = t('msg) => binaryType => string`**
 
